@@ -1,23 +1,37 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quiddance/.github/HEAD/profile/assets/quiddance-white.webp">
-  <img src="https://raw.githubusercontent.com/quiddance/.github/HEAD/profile/assets/quiddance.webp" alt="Quiddance" width="320">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quiddance/.github/HEAD/profile/assets/quiddance-white.webp">
+    <img src="https://raw.githubusercontent.com/quiddance/.github/HEAD/profile/assets/quiddance.webp" alt="Quiddance" width="280">
+  </picture>
+</p>
 
-## Software worth keeping.
+<h1 align="center">Software worth keeping.</h1>
 
-Quiddance is an independent software publisher. We make apps, web services, and open-source tools: things we want to use, built with care for the people who use them.
+<p align="center">Quiddance is an independent software publisher. We make apps, web services, and open-source tools.</p>
 
-We like software that is fast, useful, and enjoyable to spend time with. Our aim is to support each project for the long run and give it a way to carry on beyond the company.
+## Quiddance apps
 
-### What we're working on
+| App | What it does |
+| --- | --- |
+| **Aven** | A browser with Spaces, live link previews, and Split View. In development for macOS, Windows, Linux, iOS, and Android. |
+| **Pawkin** | A shared app for pet care. Keep track of feedings and medication, and keep vet records where everyone at home can find them. In a friends and family pilot. |
+| **KeyGuru** | A Mac companion for ZSA keyboards. See what’s on each layer, edit layouts, and switch layers automatically when you change apps. |
+| **Via** | A Mac VPN client. Save your gateways, connect from the menu bar, and choose which apps use your regular internet connection. |
+| **Barbar** | A customizable Mac status bar. Configure it in TOML and write your own widgets in Lua. |
 
-- **Aven** — a browser with Spaces, a sidebar, live link previews, and Split View. In development for desktop and mobile.
-- **Pawkin** — a shared app for looking after pets, from everyday care to medication and vet records. Currently in a friends and family pilot.
-- **[Semos Labs](https://semos.sh/)** — open-source terminal apps and libraries, including Glyph, Aion, and Epist. Joining Quiddance.
-- **[Attyx](https://attyx.sh/)** — an open-source terminal for running and coordinating coding agents. Joining Quiddance alongside Semos Labs.
+## Semos Labs
 
-### Around here
+[Semos Labs](https://semos.sh/) is a Quiddance subsidiary that builds open-source developer tools for the terminal.
 
-Some of our projects are open source; others are still taking shape. Public repositories include their own setup instructions, licenses, and contribution guidance. For bugs or ideas, start with the relevant project's issue tracker.
+| Project | What it does |
+| --- | --- |
+| **[Attyx](https://attyx.sh/)** | A terminal for running and coordinating coding agents. Live status shows which agents are working and which are waiting for input. |
+| **[Glyph](https://semos.sh/glyph/)** | A React renderer for building terminal interfaces with components, flexbox, and keyboard input. |
+| **[Aion](https://semos.sh/aion/)** | A terminal calendar for viewing and editing Google Calendar and CalDAV events. |
+| **[Epist](https://semos.sh/epist/)** | A terminal email client with Vim-style shortcuts for reading, searching, and replying to mail. |
 
-Sometimes a good piece of software is enough.
+[Browse Semos Labs on GitHub](https://github.com/semos-labs)
+
+## Keeping projects going
+
+We aim to support each project for the long run and give it a way to carry on beyond Quiddance. Public repositories have their own setup instructions and licenses. If you find a bug or have an idea, start with the project’s issue tracker.
